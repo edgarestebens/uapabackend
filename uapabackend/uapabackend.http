@@ -1,0 +1,6 @@
+@uapabackend_HostAddress = http://localhost:5014
+
+GET {{uapabackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

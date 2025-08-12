@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "TssMjFuwJ5TCz4IQDr9pBEpogKRmaJnABKbcQTamAs4=",
+  "Source": "uapabackend",
+  "BasePath": "_content/uapabackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
